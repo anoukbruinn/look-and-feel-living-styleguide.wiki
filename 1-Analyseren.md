@@ -1,9 +1,10 @@
 Tijdens het maken van de interface audit hebben wij "Figma" gebruikt om gecategoriseerde screenshots in te plaatsen. Eerst heeft iedereen individueel screenshots gemaakt van ieder z'n eigen page. Vervolgens zijn de screenshots gecategoriseerde.
 
 individuele screenshots
+
 <img width="696" alt="Schermafbeelding 2022-11-16 om 10 32 22" src="https://user-images.githubusercontent.com/112856687/202143394-d4b5eb77-0674-4585-a988-4993ad108870.png">
 
-gecategoriseerde screenshots
+gecategoriseerde screenshots:
 
 <img width="449" alt="Schermafbeelding 2022-11-16 om 10 33 05" src="https://user-images.githubusercontent.com/112856687/202143508-c0a25f4c-b730-406d-8129-9052e3d0486d.png">
 
