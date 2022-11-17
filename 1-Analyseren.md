@@ -26,7 +26,7 @@ In Github heeft groepslid "Tolga" een repository aangemaakt met gecategoriseerde
 
 <img width="753" alt="Schermafbeelding 2022-11-16 om 10 38 26" src="https://user-images.githubusercontent.com/112856687/202144787-bf1e2ca8-6283-4b55-8de7-eba655140c02.png">
 
-##**Living styleguide**
+## **Living styleguide**
 
 Groepslid Anouk heeft het deel van de footer gemaakt. Onderstaand wordt weergeven wat de stand van de styleguide voor de footer nu is.
 
