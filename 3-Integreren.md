@@ -1,1 +1,1 @@
-i
+Het live zetten van de website, dit is gedaan in github desktop.
