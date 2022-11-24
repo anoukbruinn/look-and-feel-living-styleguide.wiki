@@ -1,1 +1,1 @@
-t
+De hele tijd dat ik aan het bouwen was heb ik elke keer gekeken of het werkte. Ook heb ik gekeken of het er goed uit zag.
